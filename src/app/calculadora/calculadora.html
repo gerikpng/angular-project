@@ -1,0 +1,27 @@
+<div class="container">
+    <div class="form-box">
+        <form #formul = "ngForm" (ngSubmit)="calcularResultado()">
+            <h2>Calculator</h2>
+            <label for="n1">Numero 1</label>
+            <input type="number" name="n1" id="n1" [(ngModel)]="n1"/>
+
+            <label for="n2">Numero 2</label>
+            <input type="number" name="n2" id="n2" [(ngModel)]="n2"/>
+
+            <button type="submit">enviar</button>
+        </form>
+
+        <div *ngIf="valorResult">
+            <div class="result-form">
+                <p>super resultado</p>
+            </div>
+        </div>
+
+        @if(valorResult){
+            <div class="result-form">
+                <p>resultadso: <span id="valorResult">{{ valorResult }}</span></p>
+            </div>
+        }
+        
+    </div>
+</div>

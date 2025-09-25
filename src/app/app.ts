@@ -1,9 +1,20 @@
 import { Component, signal } from '@angular/core';
-import { ListaCompras } from './lista-compras/lista-compras'
+
+import { RouterOutlet, RouterLink} from '@angular/router';
+
+import { MatToolbarModule } from '@angular/material/toolbar'
+import { MatButtonModule } from '@angular/material/button'
+import { MatIconModule } from '@angular/material/icon'
 
 @Component({
   selector: 'app-root',
-  imports: [ListaCompras],
+  imports: [
+    RouterOutlet, 
+    MatButtonModule, 
+    RouterLink, 
+    MatToolbarModule,
+    MatIconModule
+  ],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
